@@ -62,8 +62,8 @@
 .bars{display:grid;gap:11px}
 .bar-row{display:grid;grid-template-columns:112px 1fr 54px;align-items:center;gap:12px;font-size:13px}
 .bar-row .lbl{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar-track{height:9px;border-radius:9px;background:rgba(255,255,255,.05);overflow:hidden}
-.bar-fill{height:100%;border-radius:9px;background:linear-gradient(90deg,var(--em3),var(--em));
+.bar-track{display:block;height:9px;border-radius:9px;background:rgba(255,255,255,.05);overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--em3),var(--em));
   transform-origin:inline-start;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
 html[dir=ltr] .bar-fill{transform-origin:left}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}

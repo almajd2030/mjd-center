@@ -172,3 +172,5 @@ html[dir=ltr] .app.collapsed .sb-collapse svg{transform:none}
 .icon-btn span{font-family:var(--num);font-size:12.5px;font-weight:600}
 .view{padding:24px 26px 60px;display:grid;gap:20px;animation:fade .4s ease both}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+[hidden]{display:none !important}
